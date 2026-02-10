@@ -1,4 +1,8 @@
 🔐 Generador de Contraseñas con Python (Tkinter)
+## 🖼️ Vista previa
+
+![Vista previa de la aplicación](images/preview.png)
+
 
 Aplicación de escritorio desarrollada en Python que permite generar contraseñas seguras de forma aleatoria, copiarlas automáticamente al portapapeles y guardarlas junto con el sitio web y usuario en un archivo local.
 
